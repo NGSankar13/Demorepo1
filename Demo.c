@@ -13,5 +13,7 @@ int main()
 
      printf(" Display This fruit names");
      
+     printf(" My Name is Apple");
+     
     return 0;
 }
