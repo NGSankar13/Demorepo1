@@ -9,6 +9,10 @@ int main()
 
    //i'm adding numbers
    int a=20;
-   int b=6q0;
+   int b=60;
+
+   int c=a+b;
+   //Addition Added
     return 0;
+
 }
