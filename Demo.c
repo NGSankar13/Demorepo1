@@ -10,6 +10,8 @@ int main()
      int b=30;
 
      printf("Addition is %d:",a+b);
+
+     printf(" Display This fruit names");
      
     return 0;
 }
